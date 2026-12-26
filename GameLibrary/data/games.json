@@ -1,0 +1,56 @@
+[
+  { "title": "Hades", "year": 2020, "genres": ["roguelike", "akcija"], "platforms": ["PC", "Switch", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Mika", "rating": 10, "comment": "Svaki pokušaj je drugačiji, ne mogu da stanem." },
+      { "author": "Nina", "rating": 9, "comment": "Odlična priča i borba." } ] },
+  { "title": "The Witcher 3", "year": 2015, "genres": ["RPG", "avantura"], "platforms": ["PC", "PlayStation", "Xbox", "Switch"],
+    "reviews": [
+      { "author": "Laza", "rating": 10, "comment": "Najbolja sporedna zadatka u igrama." },
+      { "author": "Ana", "rating": 9, "comment": "Ogroman svet, malo dugačka." },
+      { "author": "Boris", "rating": 10, "comment": "Klasik." } ] },
+  { "title": "Celeste", "year": 2018, "genres": ["platformer"], "platforms": ["PC", "Switch", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Nina", "rating": 9, "comment": "Teška, ali poštena i emotivna." },
+      { "author": "Mika", "rating": 8, "comment": "Odličan ritam skakanja." } ] },
+  { "title": "Stardew Valley", "year": 2016, "genres": ["simulacija", "RPG"], "platforms": ["PC", "Switch", "PlayStation", "Xbox", "Mobile"],
+    "reviews": [
+      { "author": "Ana", "rating": 10, "comment": "Opuštajuća, sat vremena postane deset." },
+      { "author": "Laza", "rating": 8, "comment": "Dobra, ali sporo počinje." } ] },
+  { "title": "Portal 2", "year": 2011, "genres": ["puzzle", "avantura"], "platforms": ["PC", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Boris", "rating": 10, "comment": "Genijalne zagonetke i humor." },
+      { "author": "Nina", "rating": 9, "comment": "Kratka, ali savršena." } ] },
+  { "title": "Minecraft", "year": 2011, "genres": ["sandbox", "preživljavanje"], "platforms": ["PC", "PlayStation", "Xbox", "Switch", "Mobile"],
+    "reviews": [
+      { "author": "Mika", "rating": 9, "comment": "Granica je samo mašta." },
+      { "author": "Laza", "rating": 8, "comment": "Sjajna sa društvom." } ] },
+  { "title": "Dark Souls III", "year": 2016, "genres": ["RPG", "akcija"], "platforms": ["PC", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Boris", "rating": 9, "comment": "Teško, ali zadovoljavajuće." },
+      { "author": "Ana", "rating": 7, "comment": "Previše frustrirajuće za mene." } ] },
+  { "title": "Hollow Knight", "year": 2017, "genres": ["metroidvania", "akcija"], "platforms": ["PC", "Switch", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Nina", "rating": 10, "comment": "Atmosfera i istraživanje su vrhunski." },
+      { "author": "Mika", "rating": 9, "comment": "Mnogo sadržaja za malu cenu." } ] },
+  { "title": "Red Dead Redemption 2", "year": 2018, "genres": ["akcija", "avantura"], "platforms": ["PC", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Laza", "rating": 10, "comment": "Priča i svet bez premca." },
+      { "author": "Boris", "rating": 9, "comment": "Spora, ali vredi svake minute." } ] },
+  { "title": "Rocket League", "year": 2015, "genres": ["sport"], "platforms": ["PC", "PlayStation", "Xbox", "Switch"],
+    "reviews": [
+      { "author": "Mika", "rating": 8, "comment": "Fudbal sa autima, zabavno." } ] },
+  { "title": "Civilization VI", "year": 2016, "genres": ["strategija"], "platforms": ["PC", "Switch", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Ana", "rating": 9, "comment": "Još jedan potez, još jedan potez..." },
+      { "author": "Laza", "rating": 8, "comment": "Dobra strategija, pa malo spora." } ] },
+  { "title": "Doom Eternal", "year": 2020, "genres": ["pucačina", "akcija"], "platforms": ["PC", "PlayStation", "Xbox", "Switch"],
+    "reviews": [
+      { "author": "Boris", "rating": 9, "comment": "Brza i brutalna." },
+      { "author": "Nina", "rating": 8, "comment": "Odlična muzika." } ] },
+  { "title": "Elden Ring", "year": 2022, "genres": ["RPG", "akcija"], "platforms": ["PC", "PlayStation", "Xbox"],
+    "reviews": [
+      { "author": "Mika", "rating": 10, "comment": "Slobodan svet i otkrivanje." },
+      { "author": "Ana", "rating": 9, "comment": "Teška, ali nagrađuje radoznalost." } ] },
+  { "title": "Among Us", "year": 2018, "genres": ["društvena"], "platforms": ["PC", "Mobile", "Switch"],
+    "reviews": [] }
+]

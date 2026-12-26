@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteka video igara</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Biblioteka video igara</h1>
+
+  <div class="cards">
+    <!-- Pretraga i filteri -->
+    <div class="card">
+      <h2>Pretraga</h2>
+      <input id="search" placeholder="Naziv igre">
+      <select id="genre"></select>
+      <select id="platform"></select>
+      <select id="minRating">
+        <option value="">Bilo koja ocena</option>
+        <option value="1">Prosek 1 ili više</option>
+        <option value="2">Prosek 2 ili više</option>
+        <option value="3">Prosek 3 ili više</option>
+        <option value="4">Prosek 4 ili više</option>
+        <option value="5">Prosek 5 ili više</option>
+        <option value="6">Prosek 6 ili više</option>
+        <option value="7">Prosek 7 ili više</option>
+        <option value="8">Prosek 8 ili više</option>
+        <option value="9">Prosek 9 ili više</option>
+        <option value="10">Prosek 10</option>
+      </select>
+      <button id="find" class="primary">Traži</button>
+    </div>
+
+    <!-- Dodavanje i izmena igre -->
+    <div class="card">
+      <h2 id="formTitle">Nova igra</h2>
+      <input id="title" placeholder="Naziv">
+      <select id="year"></select>
+      <p class="label">Žanrovi</p>
+      <div id="genreBoxes" class="boxes"></div>
+      <p class="label">Platforme</p>
+      <div id="platformBoxes" class="boxes"></div>
+      <button id="save" class="primary">Sačuvaj</button>
+      <button id="clear">Nova igra</button>
+      <p id="msg" class="muted"></p>
+    </div>
+
+    <!-- Top 5 -->
+    <div class="card">
+      <h2>Najbolje ocenjene igre</h2>
+      <select id="topGenre"></select>
+      <div id="top"></div>
+    </div>
+
+    <!-- Statistika -->
+    <div class="card">
+      <h2>Prosečna ocena po žanru</h2>
+      <div id="stats"></div>
+    </div>
+  </div>
+
+  <h2>Igre</h2>
+  <div id="list"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
